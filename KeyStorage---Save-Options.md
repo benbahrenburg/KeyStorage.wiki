@@ -47,11 +47,11 @@ keyStoreProvider.setFloat(forKey: "your-key", value: 1.234)
 keyStoreProvider.setURL(forKey: "your-key", value: URL(string: "http://bencoding.com")!)
 ```
 
-<b>setArray</b> - Saves Array value to the provided key
+<b>setArray</b> - Saves an NSArray value to the provided key
 
 ```swift
 let array = [1,2,3,4]
-keyStoreProvider.setArray(forKey: "your-key", value: array)
+keyStoreProvider.setArray(forKey: "your-key", value: array as NSArray)
 ```
 
 <b>setDictionary</b> - Saves NSDictionary value to the provided key
